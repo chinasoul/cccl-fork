@@ -1,0 +1,9 @@
+[
+  {
+    "name": "unstable",
+    "version": "unstable",
+    "url": "https://chinasoul.github.io/cccl-fork/unstable/",
+    "latest": true,
+    "preferred": true
+  }
+]
